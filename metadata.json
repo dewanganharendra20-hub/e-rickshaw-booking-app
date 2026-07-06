@@ -1,0 +1,6 @@
+{
+  "name": "E-Rickshaw Booking App",
+  "description": "Premium multi-role dispatcher workspace containing Customer booking app, Driver portal, and Central Admin compliance console with dynamic map simulations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
